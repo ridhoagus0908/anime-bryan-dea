@@ -1,0 +1,679 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE LAST HERO - Kisah Bryan & Dea</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #171923;
+    font-family: Arial, sans-serif;
+    color: #fff;
+}
+
+.book {
+    max-width: 850px;
+    margin: auto;
+}
+
+.page {
+    width: 100%;
+    min-height: 1050px;
+    background: #fff;
+    color: #171717;
+    padding: 25px;
+    margin: 25px auto;
+    box-shadow: 0 5px 25px rgba(0,0,0,.5);
+    page-break-after: always;
+}
+
+.cover {
+    background: linear-gradient(160deg,#07152f,#123e79,#070b19);
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 1100px;
+    overflow: hidden;
+    position: relative;
+}
+
+.cover h1 {
+    font-size: 58px;
+    letter-spacing: 5px;
+    color: #70caff;
+    text-shadow: 0 0 20px #168fff;
+    margin: 15px;
+}
+
+.cover h2 {
+    font-size: 25px;
+    color: #fff;
+}
+
+.cover p {
+    color: #b8dfff;
+    letter-spacing: 4px;
+}
+
+.cover-art {
+    width: 100%;
+    height: 550px;
+    margin: 25px 0;
+}
+
+.episode-title {
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: #164c91;
+    border-bottom: 4px solid #164c91;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.panel {
+    border: 3px solid #171717;
+    margin-bottom: 20px;
+    background: #f5f5f5;
+    overflow: hidden;
+    position: relative;
+}
+
+.panel-art {
+    width: 100%;
+    height: 310px;
+    background: linear-gradient(135deg,#dcecff,#a9bde0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: #23436a;
+    font-weight: bold;
+    font-size: 17px;
+    position: relative;
+}
+
+.panel-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+.panel-caption {
+    padding: 12px 15px;
+    background: #fff;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.dialogue {
+    display: block;
+    background: #fff;
+    border: 2px solid #222;
+    border-radius: 18px;
+    padding: 12px 16px;
+    margin: 12px 0;
+    font-size: 15px;
+    line-height: 1.5;
+    position: relative;
+}
+
+.dialogue strong {
+    display: block;
+    color: #1457a0;
+    margin-bottom: 4px;
+}
+
+.bryan strong {
+    color: #0756a8;
+}
+
+.dea strong {
+    color: #a34b83;
+}
+
+.narration {
+    background: #172033;
+    color: #fff;
+    padding: 15px;
+    margin: 12px 0;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.effect {
+    text-align: center;
+    color: #1474d4;
+    font-size: 28px;
+    font-weight: 900;
+    padding: 18px;
+    text-shadow: 0 0 8px #78caff;
+    transform: skew(-5deg);
+}
+
+.purple {
+    color: #9b4be8;
+    text-shadow: 0 0 10px #bd72ff;
+}
+
+.chapter-end {
+    text-align: center;
+    padding: 35px 10px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #176ac5;
+}
+
+.page-number {
+    text-align: center;
+    margin-top: 30px;
+    color: #777;
+    font-size: 12px;
+}
+
+@media(max-width:600px) {
+    body { padding: 5px; }
+    .page { padding: 12px; min-height: auto; }
+    .cover h1 { font-size: 38px; }
+    .panel-art { height: 230px; }
+}
+
+@media print {
+    body { background: white; padding: 0; }
+    .page {
+        margin: 0;
+        box-shadow: none;
+        width: 210mm;
+        min-height: 297mm;
+        break-after: page;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="book">
+
+<!-- COVER -->
+<section class="page cover">
+
+    <p>AN ORIGINAL ANIME FANTASY STORY</p>
+
+    <h1>THE LAST HERO</h1>
+
+    <h2>Kisah Bryan &amp; Dea</h2>
+
+    <div class="cover-art">
+        <!-- MASUKKAN ILUSTRASI COVER BRYAN DAN DEA DI SINI -->
+        <img src="cover-the-last-hero.jpg"
+        alt="Bryan dan Dea menghadapi portal dimensi"
+        style="width:100%;height:100%;object-fit:contain;"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ILUSTRASI COVER BRYAN & DEA';">
+    </div>
+
+    <p>ACTION • FANTASY • ROMANCE</p>
+    <p>SCHOOL LIFE • SUPERNATURAL</p>
+
+    <h2>THE FINAL DESTINY BEGINS</h2>
+
+</section>
+
+
+<!-- EPISODE 1 -->
+<section class="page">
+
+<h2 class="episode-title">
+EPISODE 1<br>
+HARI BIASA YANG BERUBAH MENJADI MIMPI BURUK
+</h2>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep1-adegan1.jpg" alt="Bryan di sekolah"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 1 - SUASANA SEKOLAH. Bryan duduk sendirian di kelas.';">
+    </div>
+    <div class="panel-caption">
+        Pagi yang cerah menyelimuti sebuah sekolah. Para siswa menjalani aktivitas seperti biasa. Di antara keramaian itu, seorang siswa pendiam bernama Bryan duduk di bangkunya.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep1-adegan2.jpg" alt="Dea menghampiri Bryan"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 2 - DEA MENGHAMPIRI BRYAN';">
+    </div>
+    <div class="panel-caption">
+        Dea, siswi cantik, pintar, dan ramah, menghampiri Bryan dengan senyuman.
+        <div class="dialogue dea">
+            <strong>DEA</strong>
+            "Bryan, nanti kita kerjakan tugas matematika bareng, ya?"
+        </div>
+        <div class="dialogue bryan">
+            <strong>BRYAN</strong>
+            "Eh... iya, boleh."
+        </div>
+        Bryan tersenyum kecil. Jantungnya berdegup lebih cepat.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep1-adegan3.jpg" alt="Portal ungu muncul"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 3 - LANGIT SEKOLAH BERUBAH GELAP DAN PORTAL UNGU TERBUKA';">
+    </div>
+    <div class="panel-caption">
+        Tiba-tiba langit berubah gelap. Awan berputar dengan sangat cepat. Sebuah portal raksasa berwarna ungu terbuka tepat di atas sekolah.
+    </div>
+    <div class="effect purple">BOOOOM!!!</div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep1-adegan4.jpg" alt="Monster menyerang sekolah"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 4 - GEROMBOLAN MONSTER KELUAR DARI PORTAL';">
+    </div>
+    <div class="panel-caption">
+        Puluhan portal kecil bermunculan. Gerombolan monster mengerikan keluar dari langit. Para siswa berteriak dan berlarian menyelamatkan diri.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep1-adegan5.jpg" alt="Bryan menyelamatkan Dea"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 5 - BRYAN BERLARI MENYELAMATKAN DEA DI LORONG SEKOLAH';">
+    </div>
+    <div class="panel-caption">
+        Di lorong sekolah, Dea terjebak. Seekor monster mendekatinya. Bryan melihat kejadian itu dan langsung berlari.
+        <div class="effect">DEAAA! AWAS!</div>
+        Bryan berhasil menarik Dea dan melindunginya dari serangan monster.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep1-adegan6.jpg" alt="Bryan melindungi Dea"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 6 - BRYAN BERDIRI MELINDUNGI DEA';">
+    </div>
+    <div class="panel-caption">
+        Dea menatap Bryan dengan wajah terkejut.
+        <div class="dialogue dea">
+            <strong>DEA</strong>
+            "Kenapa kamu melakukan ini untukku?"
+        </div>
+        <div class="dialogue bryan">
+            <strong>BRYAN</strong>
+            "Karena kamu adalah seseorang yang sangat berarti bagiku."
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep1-adegan7.jpg" alt="Kebangkitan kekuatan biru Bryan"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 7 - TUBUH BRYAN MEMANCARKAN CAHAYA BIRU';">
+    </div>
+    <div class="panel-caption">
+        Ketika Bryan mencoba melawan monster, tubuhnya tiba-tiba mengeluarkan cahaya biru yang sangat terang.
+        <div class="effect">SHIIIIING!!!</div>
+        Sebuah suara misterius terdengar di dalam pikirannya.
+        <div class="narration">
+            "Akhirnya... pewaris kekuatan terakhir telah terbangun."
+        </div>
+    </div>
+</div>
+
+<div class="chapter-end">AKHIR EPISODE 1</div>
+<div class="page-number">THE LAST HERO • 01</div>
+
+</section>
+
+
+<!-- EPISODE 2 -->
+<section class="page">
+
+<h2 class="episode-title">
+EPISODE 2<br>
+KEBANGKITAN PEDANG LEGENDARIS
+</h2>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep2-adegan1.jpg" alt="Raja Monster turun"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 1 - RAJA MONSTER TURUN DARI PORTAL RAKSASA';">
+    </div>
+    <div class="panel-caption">
+        Dari portal raksasa, Raja Monster turun ke bumi. Aura hitam menyelimuti tubuhnya. Seluruh sekolah bergetar karena kekuatannya.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep2-adegan2.jpg" alt="Bryan terluka"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 2 - RAJA MONSTER MENYERANG BRYAN DENGAN ENERGI HITAM';">
+    </div>
+    <div class="panel-caption">
+        Raja Monster menyerang Bryan menggunakan energi hitam yang sangat kuat. Bryan berusaha melindungi Dea, tetapi tubuhnya terluka.
+        <div class="dialogue dea">
+            <strong>DEA</strong>
+            "Bryan! Jangan paksa dirimu lagi!"
+        </div>
+        <div class="dialogue bryan">
+            <strong>BRYAN</strong>
+            "Aku tidak akan membiarkan siapa pun menyakitimu."
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep2-adegan3.jpg" alt="Excalibur Azure muncul"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 3 - PEDANG LEGENDARIS MUNCUL DARI CAHAYA BIRU';">
+    </div>
+    <div class="panel-caption">
+        Ketika Bryan hampir kalah, sebuah pedang legendaris muncul dari cahaya biru.
+        <h2>EXCALIBUR AZURE</h2>
+        <div class="narration">
+            "Bryan, pewaris terakhir. Ambillah pedang ini."
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep2-adegan4.jpg" alt="Bryan mengangkat pedang"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 4 - BRYAN MENGAMBIL EXCALIBUR AZURE';">
+    </div>
+    <div class="panel-caption">
+        Bryan menggenggam gagang pedang. Cahaya biru menyelimuti tubuhnya.
+        <div class="dialogue bryan">
+            <strong>BRYAN</strong>
+            "Jika kekuatan ini bisa melindungi Dea dan semua orang, aku akan menggunakannya!"
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep2-adegan5.jpg" alt="Azure Slash"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 5 - BRYAN MELEPASKAN SERANGAN AZURE SLASH';">
+    </div>
+    <div class="panel-caption">
+        Bryan mengayunkan pedangnya. Gelombang energi biru melesat menghancurkan gerombolan monster.
+        <div class="effect">AZURE SLASH!!!</div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep2-adegan6.jpg" alt="Simbol ungu di tangan Dea"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 6 - SIMBOL UNGU MUNCUL DI TANGAN DEA';">
+    </div>
+    <div class="panel-caption">
+        Raja Monster melihat sesuatu yang aneh pada Dea. Sebuah simbol ungu muncul di tangannya.
+        <div class="dialogue">
+            <strong>RAJA MONSTER</strong>
+            "Perempuan itu adalah kunci pembuka gerbang dimensi tertinggi!"
+        </div>
+        <div class="dialogue dea">
+            <strong>DEA</strong>
+            "Bryan... sebenarnya siapa aku?"
+        </div>
+    </div>
+</div>
+
+<div class="chapter-end">AKHIR EPISODE 2</div>
+<div class="page-number">THE LAST HERO • 02</div>
+
+</section>
+
+
+<!-- EPISODE 3 -->
+<section class="page">
+
+<h2 class="episode-title">
+EPISODE 3<br>
+IDENTITAS ASLI DEA
+</h2>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep3-adegan1.jpg" alt="Azrael muncul"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 1 - AZRAEL MUNCUL DARI DIMENSI KEGELAPAN';">
+    </div>
+    <div class="panel-caption">
+        Portal kedua terbuka. Sosok misterius bernama AZRAEL muncul dari dimensi kegelapan. Ia adalah penguasa tujuh dimensi kegelapan.
+        <div class="dialogue">
+            <strong>AZRAEL</strong>
+            "Aku telah menemukan pewaris Azure dan penjaga gerbang dimensi."
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep3-adegan2.jpg" alt="Azrael mengungkap identitas Dea"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 2 - AZRAEL MENGUNGKAP RAHASIA DEA';">
+    </div>
+    <div class="panel-caption">
+        Azrael menjelaskan bahwa Dea merupakan keturunan terakhir penjaga gerbang dimensi.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep3-adegan3.jpg" alt="Ribuan monster menyerang"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 3 - RIBUAN MONSTER MENYERANG SEKOLAH';">
+    </div>
+    <div class="panel-caption">
+        Ribuan monster mulai menyerang sekolah. Bryan mengangkat pedangnya dan mengumpulkan energi biru.
+        <div class="effect">AZURE STORM!!!</div>
+        Namun jumlah monster terlalu banyak. Bryan mulai kelelahan.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep3-adegan4.jpg" alt="Dea membangkitkan sihir"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 4 - DEA MENANGIS MELIHAT BRYAN TERLUKA';">
+    </div>
+    <div class="panel-caption">
+        Melihat Bryan terluka, Dea menangis.
+        <div class="dialogue dea">
+            <strong>DEA</strong>
+            "Aku tidak akan membiarkan siapa pun menyakiti Bryan!"
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep3-adegan5.jpg" alt="Kekuatan sihir ungu Dea"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 5 - DEA DIPENUHI ENERGI SIHIR UNGU';">
+    </div>
+    <div class="panel-caption">
+        Tubuh Dea dipenuhi energi sihir ungu. Matanya berubah menjadi ungu terang. Sebuah lingkaran sihir raksasa muncul di bawah kakinya.
+        <div class="effect purple">DIMENSIONAL BURST!!!</div>
+        Ledakan sihir menghancurkan monster-monster di sekitarnya.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep3-adegan6.jpg" alt="Kaisar Dimensi muncul"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 6 - KAISAR DIMENSI DENGAN ENAM SAYAP HITAM MUNCUL';">
+    </div>
+    <div class="panel-caption">
+        Azrael terkejut melihat kekuatan Dea. Kemudian portal raksasa terbuka. Muncul Kaisar Dimensi, makhluk raksasa dengan enam sayap hitam.
+        <div class="dialogue">
+            <strong>AZRAEL</strong>
+            "Yang Mulia, inilah dua manusia yang selama ini kita cari."
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep3-adegan7.jpg" alt="Bryan dan Dea berdiri bersama"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 7 - BRYAN BERDIRI DI SAMPING DEA MENGHADAPI KAISAR DIMENSI';">
+    </div>
+    <div class="panel-caption">
+        Bryan berdiri di samping Dea.
+        <div class="dialogue bryan">
+            <strong>BRYAN</strong>
+            "Dea, jangan takut. Kita hadapi bersama."
+        </div>
+        <div class="dialogue dea">
+            <strong>DEA</strong>
+            "Iya, Bryan. Kali ini aku juga akan melindungimu."
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep3-adegan8.jpg" alt="Bryan dan Dea saling menggenggam tangan"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 8 - BRYAN MENGGENGGAM TANGAN DEA';">
+    </div>
+    <div class="panel-caption">
+        Sebelum pertarungan berikutnya, Bryan menggenggam tangan Dea.
+        <div class="dialogue bryan">
+            <strong>BRYAN</strong>
+            "Aku menyukaimu, Dea. Dan aku ingin terus bersamamu."
+        </div>
+        <div class="dialogue dea">
+            <strong>DEA</strong>
+            "Aku juga menyukaimu, Bryan."
+        </div>
+        Mereka berdiri berdampingan menghadapi Kaisar Dimensi.
+    </div>
+</div>
+
+<div class="chapter-end">AKHIR EPISODE 3</div>
+<div class="page-number">THE LAST HERO • 03</div>
+
+</section>
+
+
+<!-- EPISODE 4 -->
+<section class="page">
+
+<h2 class="episode-title">
+EPISODE 4<br>
+AZURE KNIGHT: TRANSFORMASI PERTAMA BRYAN
+</h2>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep4-adegan1.jpg" alt="Bryan mulai berubah"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 1 - CAHAYA BIRU MULAI MENYELIMUTI BRYAN';">
+    </div>
+    <div class="panel-caption">
+        Di hadapan Kaisar Dimensi, energi biru di dalam tubuh Bryan mulai bereaksi. Pedang Excalibur Azure bergetar dan mengeluarkan cahaya yang semakin kuat.
+        <div class="narration">
+            Kekuatan terakhir yang selama ini tersegel akhirnya mulai menunjukkan wujud aslinya.
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep4-adegan2.jpg" alt="Transformasi Azure Knight"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 2 - BRYAN MENDAPATKAN ARMOR AZURE KNIGHT';">
+    </div>
+    <div class="panel-caption">
+        Armor biru bercahaya mulai membungkus tubuh Bryan. Wajah dan rambut hitam aslinya tetap terlihat.
+        <h2>AZURE KNIGHT</h2>
+        <div class="effect">AWAKENING!!!</div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep4-adegan3.jpg" alt="Dea menguasai sihir dimensi"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 3 - DEA MULAI MENGUASAI KEKUATAN DIMENSINYA';">
+    </div>
+    <div class="panel-caption">
+        Dea mulai menguasai kemampuan sihir dimensinya. Lingkaran sihir ungu muncul di kedua tangannya.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep4-adegan4.jpg" alt="Jenderal kegelapan datang"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 4 - JENDERAL TERKUAT KAISAR DIMENSI TURUN KE BUMI';">
+    </div>
+    <div class="panel-caption">
+        Kaisar Dimensi mengirim jenderal terkuatnya ke bumi. Bryan dan Dea harus bertarung bersama untuk pertama kalinya sebagai pasangan petarung.
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep4-adegan5.jpg" alt="Bryan dan Dea bertarung bersama"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 5 - BRYAN DAN DEA MELANCARKAN SERANGAN BERSAMA';">
+    </div>
+    <div class="panel-caption">
+        Serangan pedang biru Bryan berpadu dengan sihir ungu Dea. Keduanya menciptakan ledakan energi yang mengguncang medan pertempuran.
+        <div class="effect">AZURE DIMENSION COMBINATION!</div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep4-adegan6.jpg" alt="Siswa misterius muncul"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 6 - SOSOK SISWA MISTERIUS BERDIRI DI ATAS PUING SEKOLAH';">
+    </div>
+    <div class="panel-caption">
+        Saat pertarungan hampir berakhir, seorang siswa misterius muncul di atas puing-puing sekolah. Aura yang keluar dari tubuhnya terasa sangat kuat.
+        <div class="narration">
+            Kekuatan siswa misterius itu... setara dengan Bryan.
+        </div>
+    </div>
+</div>
+
+<div class="panel">
+    <div class="panel-art">
+        <img src="ep4-adegan7.jpg" alt="Bryan melihat siswa misterius"
+        onerror="this.style.display='none';this.parentElement.innerHTML='ADEGAN 7 - BRYAN DAN SISWA MISTERIUS SALING MENATAP';">
+    </div>
+    <div class="panel-caption">
+        Bryan mengangkat pedangnya. Dea berdiri di sampingnya. Siswa misterius itu tersenyum tipis.
+        <div class="dialogue">
+            <strong>SISWA MISTERIUS</strong>
+            "Jadi, kaulah pewaris Azure yang selama ini kucari."
+        </div>
+        <div class="dialogue bryan">
+            <strong>BRYAN</strong>
+            "Siapa sebenarnya dirimu?"
+        </div>
+    </div>
+</div>
+
+<div class="chapter-end">
+    TO BE CONTINUED...
+</div>
+
+<div class="page-number">THE LAST HERO • 04</div>
+
+</section>
+
+</div>
+
+</body>
+</html>
+```
